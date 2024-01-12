@@ -42,15 +42,15 @@
 1. ## Tsuki (jodan)
     - (analogicznie do shomen uchi)
     1. **ikkyo**
-      - omote
-        - https://www.youtube.com/watch?v=SEniaveGdYE  - wchodzimy najpierw nogą bliżej uke przed niego, wyjście z lekkim wyprzedzeniem w stosunku do tego co jest na filmie.
-      - ura
-         - https://youtu.be/AA3gyCtkxsY?t=8  - wchodzimy po zewnętrznej (za atakującą rękę uke) najpierw nogą dalej od uke
+        - omote
+          - https://www.youtube.com/watch?v=SEniaveGdYE  - wchodzimy najpierw nogą bliżej uke przed niego, wyjście z lekkim wyprzedzeniem w stosunku do tego co jest na filmie.
+        - ura
+           - https://youtu.be/AA3gyCtkxsY?t=8  - wchodzimy po zewnętrznej (za atakującą rękę uke) najpierw nogą dalej od uke
     1. **irimi nage**
-       - https://youtu.be/nt9KNqidPcI?t=12 
+        - https://youtu.be/nt9KNqidPcI?t=12 
     1. **kote gaeshi**
-       - https://www.youtube.com/watch?v=xlTkd9q6V9E – chudan tsuki
-       - https://youtu.be/wOriRW7g20w?t=11 – chudan tsuki
+        - https://www.youtube.com/watch?v=xlTkd9q6V9E – chudan tsuki
+        - https://youtu.be/wOriRW7g20w?t=11 – chudan tsuki
 
 1. ## Kata dori
     1. **ikkyo**
