@@ -34,10 +34,10 @@
          - ura
            - https://youtu.be/LRtp2w2-pOY?t=14 
     1. **irimi nage**
-         - https://youtu.be/LRtp2w2-pOY?t=14 – z przytrzymaniem po rzucie ręki uke na zewnątrz
+         - https://youtu.be/zgQIIymWg_k?t=3 – z przytrzymaniem po rzucie ręki uke na zewnątrz
     1. **kote gaeshi**
          - https://youtu.be/oKwQpEJM8pc?t=3 
-        - https://www.youtube.com/watch?v=ih4sVqR4t3Q 
+         - https://www.youtube.com/watch?v=ih4sVqR4t3Q 
 
 1. ## Tsuki (jodan)
     - (analogicznie do shomen uchi)
