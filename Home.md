@@ -117,7 +117,7 @@
         - ura
           -  https://youtu.be/BefpUP2-AkQ?t=107
     1. **kote gaeshi**
-        - https://www.youtube.com/watch?app=desktop&v=TDeIlR6xhSA – Tissier
+        - https://youtu.be/TDeIlR6xhSA – Tissier
         - https://youtu.be/gCO1popi3kU?t=2 
     1. **irimi nage**
         - https://youtu.be/Q0krR3Q96d8?t=11 
@@ -164,7 +164,7 @@
         - omote
           - https://youtu.be/9EdFoKa5wuI?list=PLmLk6DMwHFRC0SpzYAug7rKexOxb2rcOe&t=12
         - ura
-          - [https://youtu.be/czCX9HjgqN0?](https://youtu.be/czCX9HjgqN0?list=PLmLk6DMwHFRC0SpzYAug7rKexOxb2rcOe&t=12)[list=PLmLk6DMwHFRC0SpzYAug7rKexOxb2rcOe&t=12](https://youtu.be/czCX9HjgqN0?list=PLmLk6DMwHFRC0SpzYAug7rKexOxb2rcOe&t=12)  
+          - https://youtu.be/czCX9HjgqN0?list=PLmLk6DMwHFRC0SpzYAug7rKexOxb2rcOe&t=12  
     1. **kote gaeshi**
         - https://www.youtube.com/watch?v=hnjD0s5devg 
     1. **shiho nage**
@@ -252,7 +252,7 @@
           - https://youtu.be/28WtNChBnMs?list=PLmLk6DMwHFRAlE_Wur09Wqxr_KbUL0mw0&t=11 (przez tenkan, na rękę zewnętrzną, trzymającą wyżej)
     1. **juji garami**
         - irimi
-          - [https://youtu.be/FXghidn0lFg?](https://youtu.be/FXghidn0lFg?list=PLmLk6DMwHFRAlE_Wur09Wqxr_KbUL0mw0&t=12)[list=PLmLk6DMwHFRAlE_Wur09Wqxr_KbUL0mw0&t=12](https://youtu.be/FXghidn0lFg?list=PLmLk6DMwHFRAlE_Wur09Wqxr_KbUL0mw0&t=12) – wciągamy (pozwalamy wejść) lekko uke zatrzymując kokyu w górze; wolną ręką przechwytujemy rękę trzymającą wyżej, zrywamy uchwyt jednocześnie trzymaną ręką wchodzimy do przechwycenia drugiej ręki łukiem od góry na zewnątrz i wykonujemy dźwignię na łokciu.
+          - https://youtu.be/FXghidn0lFg?list=PLmLk6DMwHFRAlE_Wur09Wqxr_KbUL0mw0&t=12 – wciągamy (pozwalamy wejść) lekko uke zatrzymując kokyu w górze; wolną ręką przechwytujemy rękę trzymającą wyżej, zrywamy uchwyt jednocześnie trzymaną ręką wchodzimy do przechwycenia drugiej ręki łukiem od góry na zewnątrz i wykonujemy dźwignię na łokciu.
         - tenkan
           - https://youtu.be/inM1FA266xA?list=PLmLk6DMwHFRAlE_Wur09Wqxr_KbUL0mw0&t=12 – wciągamy (pozwalamy wejść) lekko uke poprzez tenkan sprowadzając trzymaną rękę ku dołowi; wolną ręką przechwytujemy rękę trzymającą wyżej, zrywamy uchwyt jednocześnie trzymaną ręką wchodzimy łukiem od dołu na zewnątrz do przechwycenia drugiej ręki i wykonujemy dźwignię na łokciu.
     1. **kote gaeshi**
@@ -357,12 +357,12 @@ analogicznie do gyaku hanmi katate dori
           - https://youtu.be/_wh8oJsK_5A?t=12 – wpuszczamy uke przez tenkan i przechwytujemy dłoń trzymającą za ramię; sprowadzamy uke z rotacją w dół, lekko odpuszczamy, żeby zrobić dźwignię **nikyo** na ramieniu, … 
     1. **sankyo**
         - omote
-          - [https://youtu.be/6HhRSO826Ww?t=238](https://youtu.be/6HhRSO826Ww?t=2387)[7](https://youtu.be/6HhRSO826Ww?t=2387) – Tissier; wpuszczenie uke przez tenkan i wejście irimi z atemi do przechwycenia ręki trzymającej za ramię, wejście jak do **ikkyo** i zejście z dociśnięciem w bark uke; przejście do przechwycenia **sankyo**; rotacja wstecz, i rozciągnięcie uke do przodu
+          - https://youtu.be/6HhRSO826Ww?t=2387 – Tissier; wpuszczenie uke przez tenkan i wejście irimi z atemi do przechwycenia ręki trzymającej za ramię, wejście jak do **ikkyo** i zejście z dociśnięciem w bark uke; przejście do przechwycenia **sankyo**; rotacja wstecz, i rozciągnięcie uke do przodu
           - https://youtu.be/XtDvwDFENlQ?list=PLmLk6DMwHFRC0SpzYAug7rKexOxb2rcOe&t=12  - j.w. na rękę trzymającą za ramię (tutaj bezpośrednio bez blokowania uke barkiem)
           - https://youtu.be/9O-LKN2iKK4?list=PLmLk6DMwHFRC0SpzYAug7rKexOxb2rcOe&t=11 – na rękę uderzającą; wejście jak do **ikkyo** omote z przejściem do **sankyo** (tutaj bezpośrednio bez blokowania uke barkiem)
         - ura
           - https://youtu.be/6HhRSO826Ww?t=2425 – Tissier; wpuszczenie uke przez tenkan i wejście irimi z atemi do przechwycenia ręki trzymającej za ramię, rotacja jak do **ikkyo** ura z zatrzymaniem przed sobą, przechwycenie **sankyo**; lekka rotacja wstecz z wypuszczeniem dźwigni w górę, potem rozciągnięcie uke z rotacją do tyłu
-          - [https://youtu.be/3qx4oFJg-xk?](https://youtu.be/3qx4oFJg-xk?list=PLmLk6DMwHFRC0SpzYAug7rKexOxb2rcOe&t=12)[list=PLmLk6DMwHFRC0SpzYAug7rKexOxb2rcOe&t=12](https://youtu.be/3qx4oFJg-xk?list=PLmLk6DMwHFRC0SpzYAug7rKexOxb2rcOe&t=12) – j.w. na rękę trzymającą poprzez **ikkyo**,
+          - https://youtu.be/3qx4oFJg-xk?list=PLmLk6DMwHFRC0SpzYAug7rKexOxb2rcOe&t=12 – j.w. na rękę trzymającą poprzez **ikkyo**,
           - https://youtu.be/5pOUD_W3aKI?list=PLmLk6DMwHFRC0SpzYAug7rKexOxb2rcOe&t=11 (na rękę uderzającą) – wejście wprost na rękę uderzającą, po rotacji dalej tak samo
     1. **yonkyo**
         - omote
@@ -438,7 +438,7 @@ analogicznie do gyaku hanmi katate dori
     1. **sankyo**
         - omote
           - https://youtu.be/EmJbj2cCq-g - wejście z blokiem na zewnątrz i przerzucenie atakującej ręki na drugą stronę
-          - https://www.youtube.com/watch?app=desktop&v=CJpkyz4ZEhI - przez wejście irimi tenkan do wewnątrz
+          - https://youtu.be/CJpkyz4ZEhI - przez wejście irimi tenkan do wewnątrz
         - ura
           - https://youtu.be/7iRhtnYV17s 
     1. **yonkyo**
@@ -576,7 +576,7 @@ Wersja z treningu: Wejście z rotacją ze ściągnięciem z góry w dół, przyt
           - https://youtu.be/7W8o5x9Hn2o?list=PLmLk6DMwHFRAlE_Wur09Wqxr_KbUL0mw0&t=10
         - ura
           - https://youtu.be/YkAsDz1jz-c 
-          - [https://youtu.be/UxCNF_sifjc?](https://youtu.be/UxCNF_sifjc?list=PLmLk6DMwHFRAlE_Wur09Wqxr_KbUL0mw0&t=11)[list=PLmLk6DMwHFRAlE_Wur09Wqxr_KbUL0mw0&t=11](https://youtu.be/UxCNF_sifjc?list=PLmLk6DMwHFRAlE_Wur09Wqxr_KbUL0mw0&t=11)
+          - https://youtu.be/UxCNF_sifjc?list=PLmLk6DMwHFRAlE_Wur09Wqxr_KbUL0mw0&t=11
     1. **sankyo**
         - omote
           - https://youtu.be/xo6JJVXZfMw  
@@ -598,7 +598,7 @@ Wersja z treningu: Wejście z rotacją ze ściągnięciem z góry w dół, przyt
           - https://youtu.be/xKzj4tlQPYg?t=12 
           - https://www.youtube.com/watch?v=3B5cAYTSyLk 
     1. **kote gaeshi**
-        - [https://youtu.be/fNMF_2kJDKg?](https://youtu.be/fNMF_2kJDKg?list=PLmLk6DMwHFRC0SpzYAug7rKexOxb2rcOe&t=12)[list=PLmLk6DMwHFRC0SpzYAug7rKexOxb2rcOe&t=12](https://youtu.be/fNMF_2kJDKg?list=PLmLk6DMwHFRC0SpzYAug7rKexOxb2rcOe&t=12)  
+        - https://youtu.be/fNMF_2kJDKg?list=PLmLk6DMwHFRC0SpzYAug7rKexOxb2rcOe&t=12  
 
 1. ## Ushiro eri dori
     1. **ikkyo**
@@ -676,7 +676,7 @@ Wersja z treningu: Wejście z rotacją ze ściągnięciem z góry w dół, przyt
       - omote
         - https://youtu.be/hWS3Gc3guGs?list=PLmLk6DMwHFRAlE_Wur09Wqxr_KbUL0mw0&t=11 
       - ura
-        - [https://youtu.be/oHySMrQ7j0U?](https://youtu.be/oHySMrQ7j0U?list=PLmLk6DMwHFRAlE_Wur09Wqxr_KbUL0mw0&t=11)[list=PLmLk6DMwHFRAlE_Wur09Wqxr_KbUL0mw0&t=11](https://youtu.be/oHySMrQ7j0U?list=PLmLk6DMwHFRAlE_Wur09Wqxr_KbUL0mw0&t=11)  
+        - https://youtu.be/oHySMrQ7j0U?list=PLmLk6DMwHFRAlE_Wur09Wqxr_KbUL0mw0&t=11  
 
 # **irimi nage** – tachi waza
 1. ## Ushiro ryote kubi dori
