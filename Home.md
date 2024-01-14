@@ -221,7 +221,7 @@
         - soto (ura)
           - https://youtu.be/c1nhaYBZ2No?t=20
         - uchi (omote)
-          - https://www.youtube.com/watch?v=rEqP_i17IOQ 
+          - https://youtu.be/o4wwYZ8-BIU
         - uchi (ura)
           - https://www.youtube.com/watch?v=9UTulCYqKp0 
     1. **tenchi nage**
