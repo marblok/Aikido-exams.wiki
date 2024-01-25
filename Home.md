@@ -599,6 +599,8 @@ Wersja z treningu: Wejście z rotacją ze ściągnięciem z góry w dół, przyt
           - https://www.youtube.com/watch?v=3B5cAYTSyLk 
     1. **kote gaeshi**
         - https://youtu.be/fNMF_2kJDKg?list=PLmLk6DMwHFRC0SpzYAug7rKexOxb2rcOe&t=12  
+    1. **kokyu nage** - nie ma w wymaganiach
+        - https://youtu.be/A4gz1qIfuC8?t=143
 
 1. ## Ushiro eri dori
     1. **ikkyo**
