@@ -717,16 +717,13 @@ Różne warianty: https://www.youtube.com/watch?v=rPiRb-2qUDQ
 # **aiki otoshi**
 1. ## Katate dori
 Tenkan i potem wychylenie uke przez kokyu ho (a’la genkei **kokyu nage**) i potem łapiemy pod kolanami i rzucamy uke albo przed (omote) albo za siebie (ura).
-
-      - https://youtu.be/1RAuF6JZkP0?t=18 
+  * https://youtu.be/1RAuF6JZkP0?t=18 
 
 Inny wariant: Przez irimi tenkan z wejściem w łokieć ręki trzymającej. Przechwycenie ręki drugą ręką i rozciągnięcie, a potem wejście pod ręką uke do jego kolan i rzut.
+   * https://www.youtube.com/watch?v=Y69RNSwFy6U
 
-      - https://www.youtube.com/watch?v=Y69RNSwFy6U
-
-Inny wariant: Ai hanmi - Wejscie równolegle i od razu pod ręką uke do chwytu pod kolanami.
-
-      - https://youtu.be/5cL1lq_3HW0 
+Inny wariant: Ai hanmi - Wejście równolegle i od razu pod ręką uke do chwytu pod kolanami.
+   * https://youtu.be/5cL1lq_3HW0 
 
 # Kokyu ho (omote-ura)
 1. ## Tachi waza - Morote dori - Kokyu ho (wejście (lekko do przodu) z uniesieniem trzymanej ręki i potem odkręcenie do rzutu a’la genkei **kokyu nage**.
