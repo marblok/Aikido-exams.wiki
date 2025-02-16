@@ -13,9 +13,9 @@
 1. ## Shomen uchi
     1. **ikkyo**
         - omote
-          - https://youtu.be/sQqUeFzZaNg - wchodzimy najpierw nogą bliżej uke przed niego
+          - https://youtu.be/sQqUeFzZaNg - wchodzimy najpierw nogą bliżej uke przed niego i blisko niego
         - ura
-          - https://youtu.be/sQqUeFzZaNg?t=17  - wchodzimy po zewnętrznej (za atakującą rękę uke) najpierw nogą dalej od uke
+          - https://youtu.be/sQqUeFzZaNg?t=17  - wchodzimy po zewnętrznej (za atakującą rękę uke) najpierw nogą dalej od uke odchodzą nieco w bok w lekki dystans
     1. **nikyo**
         - omote
           - https://youtu.be/ETVi6khmA_g 
