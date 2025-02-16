@@ -20,7 +20,7 @@
         - omote
           - https://youtu.be/ETVi6khmA_g 
         - ura
-          - https://youtu.be/ETVi6khmA_g?t=29 - zejście jak do ikkyo, ale sprowadzamy rękę uke nisko przechwytując i prowadząc za nadgarstek, nisko zaczynamy zakładać dźwignię nikkyo wracając z niąc do ramienia.
+          - https://youtu.be/ETVi6khmA_g?t=29 - zejście jak do ikkyo, ale sprowadzamy rękę uke nisko przechwytując i prowadząc za nadgarstek, nisko zaczynamy zakładać dźwignię nikyo wracając z niąc do ramienia.
     1. **sankyo**
         - omote
           - https://youtu.be/bRc-UjpA0Jk?t=3 
