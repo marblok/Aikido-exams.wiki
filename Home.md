@@ -35,6 +35,7 @@
            - https://youtu.be/LRtp2w2-pOY?t=14 
     1. **irimi nage**
          - https://youtu.be/zgQIIymWg_k?t=3 – z przytrzymaniem po rzucie ręki uke na zewnątrz
+         - https://youtu.be/QQAb-7Rz2No?t=101 - wyrzucenie uke bez przytrzymania
     1. **kote gaeshi**
          - https://youtu.be/oKwQpEJM8pc?t=3 
          - https://www.youtube.com/watch?v=ih4sVqR4t3Q 
