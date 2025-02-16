@@ -97,6 +97,7 @@
     1. **irimi nage**
         - omote
           - https://youtu.be/78oiUVFgMrs?t=9 
+          - https://youtu.be/QQAb-7Rz2No?t=63
         - ura
           -  https://youtu.be/78oiUVFgMrs?t=44  
     1. **nikyo** – nie ma wymaganiach
