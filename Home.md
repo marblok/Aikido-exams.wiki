@@ -1,7 +1,7 @@
 # **Tachi waza**
 1. ## Katate dori ##
     1. **kokyu ho (omote-ura)**
-        - coś jak genkei **kokyu nage**
+        - sokumen-irminage (coś jak genkei **kokyu nage**)
         - https://www.youtube.com/watch?v=7pZ1BMUF_as
         - https://www.youtube.com/watch?v=sk1aLsxZ6uM (Hofman)
         - https://www.youtube.com/watch?v=g3frwLQlJ5U&t=58s  (Sokumen **irimi nage**)
